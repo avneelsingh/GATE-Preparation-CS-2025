@@ -1,4 +1,4 @@
-# 📚 GATE CS Preparation
+# 📚 GATE CS Preparation 2025
 
 A comprehensive and well-structured repository containing notes, solved problems, formulas, and practice resources for GATE Computer Science preparation. This repository is designed to help learners systematically cover the entire syllabus and practice efficiently.
 
